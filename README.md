@@ -84,7 +84,7 @@ Use the MCP server https://mcp.getreadystack.com/company/mcp and tell me which o
 
 ## Privacy
 
-Which companies you ask about is written down nowhere. The server notes the time, how many companies were asked, how many were found and how many had a notice, never which. What the registers answer stays in memory for under an hour, so that they aren't asked twice. No login, no cookie, no tracking. The names go from our server in the USA to the registers of France and Norway when they are looked up there; UK names are matched on our own server, and only the number goes to Companies House. Your chat itself runs under your assistant's own terms.
+Which companies you ask about is written down nowhere. The server notes the time, how many companies were asked, how many were found and how many had a notice, never which. What the registers answer stays in memory for under an hour, so that they aren't asked twice. No login, no cookie, no tracking. The names go from our server in the USA to the registers of France and Norway when they are looked up there; UK names are matched on our own server, and only the number goes to Companies House. Your chat itself runs under your assistant's own terms. In full: [PRIVACY.md](PRIVACY.md).
 
 Questions, or a wrong answer: [support@jmshinhwa.org](mailto:support@jmshinhwa.org) or an [issue](https://github.com/jmshinhwa/company-insolvency-check/issues). A wrong answer is mended first.
 

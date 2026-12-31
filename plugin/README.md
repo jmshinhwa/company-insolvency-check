@@ -10,4 +10,4 @@ Give Claude your customer or supplier list, by name or by number, from the chat 
 
 **Good to know:** a petition is a request to the court, not an insolvency. "No insolvency notice found" is not a clean bill of health. Private people are not looked up. Which companies you ask about is written down nowhere. Public data, not legal advice.
 
-Sources, limits and privacy in full: https://github.com/jmshinhwa/company-insolvency-check
+Sources, limits and privacy in full: https://github.com/jmshinhwa/company-insolvency-check (privacy: https://github.com/jmshinhwa/company-insolvency-check/blob/main/PRIVACY.md)
