@@ -10,25 +10,22 @@ You give a list of customers or suppliers, by name or by number. Your assistant 
 
 ## What comes back
 
-> *Is anything wrong with these three before we ship on account?*
+*"Is anything wrong with this one before we ship on account?"*
 
-```text
-WINDING-UP PETITION FILED: [name covered by us] LTD (UK)
-Somebody who says it owes them money has asked the court to wind it up. Published 31 December 2026.
-Petition by: HM Revenue and Customs.
-Hearing: 13 January 2027, 10:30.
-12 January 2027 (12 days left): Last day to tell the petitioner's solicitor that you want to be heard, for or against.
-Write to: General Counsel and Solicitor to HM Revenue and Customs, 14 Westfield Avenue, Stratford, London, E20 1HZ.
-Its accounts have been overdue for 28 days.
-The register still says active.
-Notice (The Gazette): https://www.thegazette.co.uk/notice/...
-```
+> **WINDING-UP PETITION FILED: ▇▇▇▇▇▇▇▇ LTD (UK)**
+> Somebody who says it owes them money has asked the court to wind it up. Published 31 December 2026.
+> - **Petition by:** HM Revenue and Customs
+> - **Hearing:** 13 January 2027, 10:30
+> - **12 January 2027 (12 days left):** last day to tell the petitioner's solicitor that you want to be heard, for or against
+> - **Write to:** General Counsel and Solicitor to HM Revenue and Customs, 14 Westfield Avenue, Stratford, London, E20 1HZ
+> - Its accounts have been overdue for 28 days. The register still says active.
+> - Notice (The Gazette): *its own address*
 
-That is a real answer of 31 December 2026. We covered the name: a petition is a request to the court, it can be paid or dismissed before the day, and then the check says **PETITION DISMISSED**.
+That is a real answer of 31 December 2026, with the name covered by us. A petition is a request to the court. The debt can be paid and the petition dismissed; once that is published, the check says **PETITION DISMISSED**.
 
 ## Why not just look the company up?
 
-- **The register is the last to know.** We drew 135 UK companies by lot out of the notices of September to November 2026. For 129 there was a paper on both sides. In 119 of them The Gazette came before Companies House, by 8 days at the median.
+- **The register hears later.** We drew 135 UK companies by lot out of the notices of September to November 2026. For 129 there was a paper on both sides. In 119 of them The Gazette came before Companies House, by 8 days at the median.
 - **It comes in heaps.** On 31 December 2026 alone we counted 91 winding-up petitions in The Gazette; 86 of them came from the tax office.
 - **A web search is slower than the court.** The same evening we searched the web for two of that day's notices, one British and one French, by full name and company number. Neither came up. For the British firm the search offered another one with a similar name.
 
