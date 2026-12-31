@@ -1,0 +1,12 @@
+{
+  "name": "company-insolvency-check",
+  "owner": { "name": "Rulestamp", "email": "support@jmshinhwa.org" },
+  "metadata": { "description": "Is a customer or supplier going under? Official insolvency notices of the UK, France and Norway, read inside your own Claude." },
+  "plugins": [
+    {
+      "name": "company-insolvency-check",
+      "source": "./plugin",
+      "description": "Winding-up petitions, liquidations and bankruptcies out of official notices, the last day for a creditor to act, and the letter that goes out."
+    }
+  ]
+}

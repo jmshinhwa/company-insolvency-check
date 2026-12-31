@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "company-insolvency-check": {
+      "type": "http",
+      "url": "https://mcp.getreadystack.com/company/mcp"
+    }
+  }
+}

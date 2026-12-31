@@ -1,0 +1,13 @@
+{
+  "name": "company-insolvency-check",
+  "displayName": "Company Insolvency Check: UK, France, Norway",
+  "version": "1.0.0",
+  "description": "Is a customer or supplier going under? Winding-up petitions, liquidations and bankruptcies out of official notices, the last day for a creditor to act, and the letter that goes out.",
+  "author": { "name": "Rulestamp", "email": "support@jmshinhwa.org", "url": "https://github.com/jmshinhwa/company-insolvency-check" },
+  "homepage": "https://github.com/jmshinhwa/company-insolvency-check",
+  "repository": "https://github.com/jmshinhwa/company-insolvency-check",
+  "license": "MIT",
+  "keywords": ["insolvency", "winding-up petition", "credit control", "accounts receivable", "supplier check", "due diligence", "companies house", "the gazette", "bodacc", "liquidation"],
+  "privacyPolicyUrl": "https://jmshinhwa.org/privacy/",
+  "supportUrl": "https://github.com/jmshinhwa/company-insolvency-check/issues"
+}

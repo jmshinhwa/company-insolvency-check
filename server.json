@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jmshinhwa/company-insolvency-check-uk-france-norway",
+  "title": "Company Insolvency Check: UK, France, Norway",
+  "description": "Paste customer names: who has a winding-up petition, liquidation or bankruptcy, and by when to act.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/jmshinhwa/company-insolvency-check",
+  "repository": { "url": "https://github.com/jmshinhwa/company-insolvency-check", "source": "github" },
+  "icons": [ { "src": "https://mcp.getreadystack.com/company/icon.png", "mimeType": "image/png", "sizes": [ "512x512" ] } ],
+  "remotes": [ { "type": "streamable-http", "url": "https://mcp.getreadystack.com/company/mcp" } ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Rulestamp",
+      "what_you_hold": "For each customer or supplier, by name or number: whether a winding-up petition, administration, liquidation or bankruptcy was published, on which day, the notice's own address, the hearing, the last day for a creditor to act and whom to write to, as far as the notice names them. A petition is called a petition, never an insolvency.",
+      "needs": "Nothing: no key, no account. Up to 10 companies in one call.",
+      "tools": [ "check_companies" ],
+      "sources": "Companies House and The Gazette (United Kingdom, notices from 1 July 2026, read daily), Recherche d'entreprises and BODACC (France), Enhetsregisteret (Norway).",
+      "privacy": "https://github.com/jmshinhwa/company-insolvency-check#privacy",
+      "support": "support@jmshinhwa.org",
+      "note": "Public data, not legal or credit advice. Not connected with any register, court or Anthropic."
+    }
+  }
+}
