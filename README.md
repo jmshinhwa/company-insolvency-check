@@ -1,5 +1,7 @@
 # Company Insolvency Check: UK, France, Norway
 
+Already have a list to keep an eye on? [Watch your customers and suppliers every morning](https://jmshinhwa.org/watch).
+
 **Ten to five. The van is loaded, on thirty days' credit. Paste the customer's name into Claude before it leaves the yard.**
 
 ![The register says Active. The court has the same company down for 13 January, 10:30](https://raw.githubusercontent.com/jmshinhwa/company-insolvency-check/main/assets/active_and_petition.png)
